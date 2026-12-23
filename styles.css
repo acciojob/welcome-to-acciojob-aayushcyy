@@ -1,1 +1,6 @@
 /*  your css code here. If applicable */
+div{
+	height: 2px; 
+	width: 100%;
+	background-color: whitesmoke;
+}
